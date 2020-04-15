@@ -6,27 +6,15 @@ for Float use `ParseFloat()`, integer uses `ParseInt()`, double uses `ParseDoubl
 for string Values the Default Value will suffice.
 
 ```
-public string StringConfig 
-{
-    set => Manager.GetConfigByKey("a string key").Value = value;
-    get => Manager.GetConfigByKey("a string key").Value;
-}
+public string StringConfig = Manager.GetConfigByKey("a string key").Value;
 
-public bool BooleanConfig 
-{
-    set => Manager.GetConfigByKey("a bool key").Value = value+"";
-    get => Manager.GetConfigByKey("a bool key").ParseBoolean();
-}
 
-public float FloatConfig 
-{
-    set => Manager.GetConfigByKey("a float key").Value = value+"";
-    get => Manager.GetConfigByKey("a float key").ParseFloat();
-}
+public bool BooleanConfig = Manager.GetConfigByKey("a bool key").ParseBoolean();
 
-public int IntConfig 
-{
-    set => Manager.GetConfigByKey("an int key").Value = value+"";
-    get => Manager.GetConfigByKey("an int key").ParseInt();
-}
+
+public float FloatConfig = Manager.GetConfigByKey("a float key").ParseFloat();
+
+
+public int IntConfig = Manager.GetConfigByKey("an int key").ParseInt();
+
 ```
