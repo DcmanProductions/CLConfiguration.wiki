@@ -1,4 +1,5 @@
 # Getting Config Rule
+Use the Method `GetConfigByKey()` to get the specified config value.
 
 To Convert a Config Value to Bool use the `ParseBoolean()` Method
 for Float use `ParseFloat()`, integer uses `ParseInt()`, double uses `ParseDouble()`
