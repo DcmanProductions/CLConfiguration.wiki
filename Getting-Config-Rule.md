@@ -9,12 +9,12 @@ for string Values the Default Value will suffice.
 public string StringConfig = Manager.GetConfigByKey("a string key").Value;
 
 
-public bool BooleanConfig = Manager.GetConfigByKey("a bool key").ParseBoolean();
+public bool BooleanConfig = Manager.GetConfigByKey("a bool key").Value;
 
 
-public float FloatConfig = Manager.GetConfigByKey("a float key").ParseFloat();
+public float FloatConfig = Manager.GetConfigByKey("a float key").Value;
 
 
-public int IntConfig = Manager.GetConfigByKey("an int key").ParseInt();
+public int IntConfig = Manager.GetConfigByKey("an int key").Value;
 
 ```
