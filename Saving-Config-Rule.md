@@ -1,12 +1,12 @@
 # Saving Config Rule
 By setting the Config Value Equal to an appropriate value converted to string will automatically write to the config file
 
-```
-Manager.GetConfigByKey("a string key").Value = "Hello";
+```csharp
+Manager.GetOrCreate("a string key", "Default Value").Value = "Hello";
 
-Manager.GetConfigByKey("a bool key").Value = true;
+Manager.GetOrCreate("a bool key", false).Value = true;
 
-Manager.GetConfigByKey("a float key").Value = 1.5;
+Manager.GetOrCreate("a float key", 0.0f).Value = 1.5;
 
-Manager.GetConfigByKey("an int key").Value = 1;
+Manager.GetOrCreate("an int key",0).Value = 1;
 ```
