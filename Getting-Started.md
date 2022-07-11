@@ -1,5 +1,5 @@
 # Getting Started
-```
+```csharp
 public ConfigManager Manager;
 
 public void HandleConfig(){
