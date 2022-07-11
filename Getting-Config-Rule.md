@@ -1,20 +1,16 @@
 # Getting Config Rule
-Use the Method `GetConfigByKey()` to get the specified config value.
+Use the Method `GetOrCreate([name], [default value])` to get the specified config value or have it created.
 
-To Convert a Config Value to Bool use the `ParseBoolean()` Method
-for Float use `ParseFloat()`, integer uses `ParseInt()`, double uses `ParseDouble()`
-for string Values the Default Value will suffice.
-
-```
-public string StringConfig = Manager.GetConfigByKey("a string key").Value;
+```csharp
+public string StringConfig = Manager.GetOrCreate("a string key", "default value").Value;
 
 
-public bool BooleanConfig = Manager.GetConfigByKey("a bool key").Value;
+public bool BooleanConfig = Manager.GetOrCreate("a bool key", false).Value;
 
 
-public float FloatConfig = Manager.GetConfigByKey("a float key").Value;
+public float FloatConfig = Manager.GetOrCreate("a float key", 0.0f).Value;
 
 
-public int IntConfig = Manager.GetConfigByKey("an int key").Value;
+public int IntConfig = Manager.GetOrCreate("an int key",0).Value;
 
 ```
